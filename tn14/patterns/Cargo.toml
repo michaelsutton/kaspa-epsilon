@@ -1,0 +1,13 @@
+[package]
+name = "kaspa-script-patterns"
+version = "0.0.1"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[lib]
+path = "../../crates/script-patterns/src/lib.rs"
+
+[dependencies]
+kaspa-consensus-core = { path = "../../../rusty-kaspa/consensus/core" }
+kaspa-txscript = { path = "../../../rusty-kaspa/crypto/txscript" }

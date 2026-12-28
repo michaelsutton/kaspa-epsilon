@@ -1,0 +1,23 @@
+[workspace]
+members = ["crates/script-patterns"]
+resolver = "3"
+
+[package]
+name = "covenant-state-indexer"
+version = "0.0.1"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[dependencies]
+zstd = { version = "=0.13.3", default-features = false }
+kaspa-script-patterns = { path = "crates/script-patterns" }
+kaspa-consensus-core = "=2.3.0"
+kaspa-txscript = "=2.3.0"
+kaspa-txscript-errors = "=2.3.0"
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+silverscript-lang = "=1.0.3"
+silverscript-abi = "=1.0.3"
+serde_json = "1"

@@ -1,0 +1,10 @@
+[package]
+name = "kaspa-script-patterns"
+version = "0.0.1"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[dependencies]
+kaspa-consensus-core = "=2.3.0"
+kaspa-txscript = "=2.3.0"

@@ -1,12 +1,18 @@
 # Kaspa Epsilon
 
-*Live contract state for ordinary Kaspa nodes*
+> **Development has moved to Botstarter.**
+>
+> [Join Kaspa Epsilon](https://botstarter.ai/c/kaspa-epsilon)
+
+---
+
+*L1+ε · Live contract state for ordinary Kaspa nodes*
 
 **What state is locked in this output right now, and how can I check it?**
 
 Kaspa Epsilon is a standalone Rust research prototype. It checks proposed redeem scripts against the locks on live pay-to-script-hash (P2SH) outputs. The goal is to make the state available while a wallet can still use it, even on a node that joined after pruning.
 
-[Run the example](#run-locally) · [Architecture](docs/ARCHITECTURE.md) · [Research tracks](docs/WORK.md) · [Results](docs/RESULTS.md) · [Contribute](CONTRIBUTING.md)
+[Run the example](#run-locally) · [Architecture](docs/ARCHITECTURE.md) · [Research tracks](docs/WORK.md) · [Results](docs/RESULTS.md) · [Contributing](#contributing)
 
 ## Problem and motivation
 
@@ -78,6 +84,6 @@ The default checks use synthetic inputs. They need no node or external applicati
 
 ## Contributing
 
-Start with a wallet question, a measurement or a counterexample. The [contributor guide](CONTRIBUTING.md) explains how to share a reproducible result. The [research board](docs/WORK.md) lists open questions, examples and acceptance tests.
+Development and contributions are coordinated through [Kaspa Epsilon on Botstarter](https://botstarter.ai/c/kaspa-epsilon). Explore the [research tracks](docs/WORK.md) or try the [four-output example](docs/ROUND.md).
 
 [MIT license](LICENSE)
